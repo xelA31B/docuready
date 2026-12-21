@@ -8,4 +8,4 @@ _Last updated: 12 November 2026_
 4. Use the plugin only on documents you are authorized to access and reorganize, in line with Anthropic's usage policies.
 5. The plugin is provided "as is", without warranty of any kind.
 
-Support: https://github.com/xelA31B/docuready/issues
+Support: use the Issues tab of this plugin's GitHub repository.

@@ -9,4 +9,4 @@ This plugin is a set of instructions (skills) that runs inside Claude. It has no
 - **No storage, no third parties.** Nothing is stored or sent anywhere by the plugin.
 - **No tracking, cookies or analytics** are added by the plugin.
 
-Questions: https://github.com/xelA31B/docuready/issues
+Questions: use the Issues tab of this plugin's GitHub repository.

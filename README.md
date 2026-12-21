@@ -2,16 +2,9 @@
 
 AI agents give wrong answers when company documents are a mess. Docuready audits your documents, fixes the structure and gives agents the context they need.
 
-## Install
+## Get it
 
-**Claude app (web, desktop):** Plugins → add a marketplace from a GitHub repository → `xelA31B/docuready` → install **Docuready**. Once approved in the Claude directory, search for **Docuready** in Plugins.
-
-**Claude Code (VS Code or terminal):**
-
-```
-/plugin marketplace add xelA31B/docuready
-/plugin install docuready@docuready
-```
+In Claude (web, desktop or Claude Code), open **Plugins**, search the directory for **Docuready** and add it.
 
 ## Skills
 
